@@ -6,7 +6,7 @@
 
         <item>
         
-            <title>Swish 1.13.3</title>
+            <title>Swish 1.13.4</title>
 
             <description><![CDATA[
             <style> html { font-size: 11px } </style>
@@ -14,6 +14,12 @@
             <!-- <p>I have started working on Swish 2 🚀 Email <a href="mailto:info@highlyopinionated.co">info@highlyopinionated.co</a> with your ideas!</p> -->
             <!-- <p>Thanks for trying the beta! Please report any bugs to <a href="mailto:info@highlyopinionated.co">info@highlyopinionated.co</a> 🪲</p> -->
             <!-- <p>🌟 Like Swish? Write a review on <a href="https://www.producthunt.com/products/swish/reviews/new">Product Hunt</a>, <a href="https://alternativeto.net/software/swish-app/">AlternativeTo</a> or <a href="https://www.slant.co/topics/526/viewpoints/39/~best-window-manager-for-mac~swish">Slant</a>.</p> -->
+
+            <h3>Swish 1.13.4</h3>
+            <ul>
+            <li>New System Protection Override Permission flow when installing Swish on macOS 27.3.</li>
+            <li>Fixed some edge cases where macOS tiling would not properly fall back to Swish’s snapping engine.</li>
+            </ul>
 
             <h3>Swish 1.13.3</h3>
             <ul>
@@ -70,11 +76,11 @@
             </ul>
             ]]></description>
 
-            <pubDate>Sun, 13 Sep 2026 18:30:55 +0200</pubDate>
+            <pubDate>Tue, 22 Dec 2026 19:54:16 +0100</pubDate>
             <sparkle:minimumSystemVersion>12</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/chrenn/swish-dl/releases/download/1.13.3/Swish.sparkle.dmg" sparkle:version="80" sparkle:shortVersionString="1.13.3" length="5359456" type="application/octet-stream" sparkle:edSignature="ss8cStczceUkj435NXTbKea7FPJzGm2igmIh7KAdjgfHEkbOrpozg5D4FWBzpiRGwDCFtYgZZTI639MFfPFQCA=="/>
+            <enclosure url="https://github.com/chrenn/swish-dl/releases/download/1.13.4/Swish.sparkle.dmg" sparkle:version="81" sparkle:shortVersionString="1.13.4" length="5663352" type="application/octet-stream" sparkle:edSignature="sy7Qbz/Vy7lTTt2jR3q2GVIxXYwbEw2bWjt2JhZOwxXFJcnxFr2W5aqPDzbBe7w8anFgAanWc5PnybCNOhn5Ag=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/chrenn/swish-dl/releases/download/1.13.3/Swish.sparkle.delta" sparkle:version="80" sparkle:shortVersionString="1.13.3" sparkle:deltaFrom="79" length="2991182" type="application/octet-stream" sparkle:edSignature="eYQoknpqwuwHGVTU1x2sJ3CvCg/k7Z9Jx0oFrBTNWJoL2Kr0R3sKGea6rct4r678x4RXK3TY/7BWBn9LlboVBg=="/>
+                <enclosure url="https://github.com/chrenn/swish-dl/releases/download/1.13.4/Swish.sparkle.delta" sparkle:version="81" sparkle:shortVersionString="1.13.4" sparkle:deltaFrom="80" length="1466105" type="application/octet-stream" sparkle:edSignature="Ht8iP1Q5NoOklOi8JDlGGeW6/MfrTvF1o8ZEGMkBUKFbMr7U0XYoepuWffOzeO+DZE0QwiNdHJgvXxLzAeolBg=="/>
             </sparkle:deltas>
 
         </item>
